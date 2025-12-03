@@ -1,0 +1,4 @@
+cd /Users/huangwanxin/.gemini/antigravity/scratch/sudoku-online
+git branch -M main
+git remote add origin https://github.com/<RH1028>/sudoku-online.git
+git push -u origin main
